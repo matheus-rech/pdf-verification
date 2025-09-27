@@ -1,0 +1,17 @@
+# Development files - DO NOT DEPLOY
+test_*.html
+*.py
+__pycache__/
+*.pyc
+
+# Duplicate files
+merged_complete.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
